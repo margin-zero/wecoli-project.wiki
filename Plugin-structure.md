@@ -1,6 +1,4 @@
-# Plugin structure
-
-## What is component - exactly?
+# What is component - exactly?
 
 As you already know - components are written in HTML5, CSS3 and JavaScript, so elements of single component are codes written in these languages. Each component has it's own JavaScript part. Some components have special HTML structure you need to write (with dedicated class names or elements ids) to use these components, and some components have their own CSS files to provide initial display values for HTML elements.
 
