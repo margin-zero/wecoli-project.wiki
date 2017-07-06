@@ -8,4 +8,4 @@ WECOLI stands for Web Component Library - it is free library of web components y
 
 Well... Few month ago I was looking for project which could help me to improve my HTML5, CSS3 and JavaScript skills and idea of creating small library of simple web page components seemed to be great for me. It gives me opportunity to work with not very complicated components and each of the components involves diffrent problems to solve. So I started to work on this project.
 
-But don't overestimate this project. I have no aspiration to create something very big and well known all around the world. But - from other hand - I think I can write few useful, easy to use plugins.
+Don't overestimate this project. I have no aspiration to create something very big and well known all around the world. But - from other hand - I think I can write few useful, easy to use plugins.
