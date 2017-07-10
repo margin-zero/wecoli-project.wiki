@@ -15,7 +15,7 @@
 
 ### About WCL-SlideShow
 
-SlideShow is quick way to create slide shows from your images. As you can see in markup example above - just put your images into html code and wrap it in container with .wcl-slideshow-container class.
+SlideShow is quick way to create slide shows from your images. As you can see in markup example above - just put your images into html code and wrap it in container with ".wcl-slideshow-container" class.
 
 That's all.
 
