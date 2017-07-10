@@ -75,5 +75,5 @@ This parameter says what to do if the image is larger than container - to clip i
 
 Valid values:
 * "true" - clip image
-* "false" - do not clip image - resize container to images' size instead.
+* "false" - do not clip image - resize container to images' size.
 
