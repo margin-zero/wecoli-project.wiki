@@ -6,24 +6,24 @@
 <div class="wcl-slideshow-container" data-slide-mode="auto" data-slide-interval="3000" data-slide-fit="contain" data-slide-clip="true">
     <img src="..." alt="...">
     <img src="..." alt="...">
-    ...`
+    ...
     <img src="..." alt="...">
 </div>
 ```
 
 * CSS        : css/wcl-slideshow.css
 
-### About WCL-PreSpaceCutter
+### About WCL-SlideShow
 
-PreSpaceCutter is simple plugin which makes coding pre-formatted text easier.
+SlideShow is quick way to create slide shows from your images. As you can see in markup example above - just put your images into html code and wrap it in container with .wcl-slideshow-container class.
 
-When you are working on your html code and you have to write some pre-formatted text, it is a little bit problematic. In most cases you want to put your PRE text starting from left border of your container. If you want to archieve this you have to remove indentations from your code what obviously breaks code flow in your editor.
+That's all.
 
-PreSpaceCutter will help you to solve this problem.
+You don't have to put any additional parameters to make your slideshow work, but with parameters you can customize your slideshow's behavior.
 
 ### How to add WCL-PreSpaceCutter to your project?
 
-Plugin is just JavaScript file (wcl-prespacecutter.js) - put it somewhere in your project's directory and link it at the end of body of your document: <script src="wcl-prespacecutter.js"> </script> - it will run automatically when your page is loaded. 
+This plugin needs JavaScript file (js/wcl-slideshow.js), css for some styling (css/wcl-slideshow.css) and you have to put your images into container with .wcl-slideshow-container class.
 
 ### How WCL-PreSpaceCutter works?
 
