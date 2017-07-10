@@ -25,11 +25,9 @@ You don't have to put any additional parameters to make your slideshow work, but
 
 This plugin needs JavaScript file (js/wcl-slideshow.js), CSS for some styling (css/wcl-slideshow.css) and you have to put your images into container with .wcl-slideshow-container class in your HTML code.
 
-### How WCL-PreSpaceCutter works?
+### How WCL-SlideShow works?
 
-Basically WCL-PreSpaceCutter removes spaces from left side of your preformatted text but keeps line structure of this text. If the first or the last line of text is empty or spaces-only - it is also removed. That's all. What does it mean for you? You can write your pre-formatted text code according to your code indentations and plugin will remove unecessary spaces on-fly assuming that your leftmost line starts at the left border of the container. 
+This plugin displays all images from your SlideShow container in order, according to given parameters. You can change slide changing method (auto, manual), time interval between two slides, method of fitting image into container.
 
-### Which elements are processed?
-
-By default WCL-PreSpaceCutter processes CODE elements which are direct children of PRE elements ( pre > code) and all PRE elements. In most cases this is enough, but it's very easy to change this selection of elements beacause plugin starts with parameter which is simple jQuery selector. Take a look into source code of the plugin - it starts in first lines. If you want to change processed elements just change parameter in wclPreSpaceCutterRun() - according to jQuery selector rules. You can select elements with particular ID or class, but remember: this plugin checks type of element first - if element is CODE then plugin processes html code of this element, if element is not CODE then plugin processes all text nodes of the element. 
+### Parameters
 
