@@ -21,7 +21,7 @@ That's all.
 
 You don't have to put any additional parameters to make your slideshow work, but with parameters you can customize your slideshow's behavior.
 
-### How to add WCL-PreSpaceCutter to your project?
+### How to add WCL-SlideShow to your project?
 
 This plugin needs JavaScript file (js/wcl-slideshow.js), css for some styling (css/wcl-slideshow.css) and you have to put your images into container with .wcl-slideshow-container class.
 
