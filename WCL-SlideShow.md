@@ -1,7 +1,7 @@
 ### Plugin elements
 
 * JavaScript : js/wcl-slideshow.js
-* HTML Markup: 
+* HTML Markup (with example parameters): 
 ```
 <div class="wcl-slideshow-container" data-slide-mode="auto" data-slide-interval="3000" data-slide-fit="contain" data-slide-clip="true">
     <img src="..." alt="...">
