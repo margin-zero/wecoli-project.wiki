@@ -56,3 +56,14 @@ Valid values:
 
 When you ommit this parameter or given value is not valid, slideshow will use default value "5000"
 
+#### data-slide-fit
+
+This parameter says how to fit every image into slideshow container.
+
+Valid values:
+* "cover" - image will be proportionally resized to cover whole area of container and centered horizontally and vertically
+* "contain" - image will be proportionally resized to display whole image inside of the container and then centered horizontally and vertically
+* "width" - image will fit it's width to containers width, height will be calculated proportionally
+* "height" - image will fit it's height to container height, width will be calculated proportionally
+* "none" - image will not be resized
+
