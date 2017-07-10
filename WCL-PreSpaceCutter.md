@@ -1,2 +1,5 @@
-### Plugin name: wcl-PreSpaceCutter
-### JavaScript : wcl-prespacecutter.js
+### Plugin elements
+
+JavaScript : wcl-prespacecutter.js
+HTML Markup: none
+CSS        : none
