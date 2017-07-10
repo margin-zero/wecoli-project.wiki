@@ -45,7 +45,7 @@ Parameters are:
 Valid values: 
 * "auto" - your slides will change automatically after given period of time
 * "manual" - your slides will change only when you click your slide
-* "default" - your slides will change automatically after given period of time but you can also change slides with our mouseclick.
+* "default" - your slides will change automatically after given period of time but you can also change slides with your mouseclick.
 
 When you ommit this parameter deafult value "default" will be set.
 
