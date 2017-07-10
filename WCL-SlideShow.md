@@ -36,7 +36,7 @@ You can set plugins' parameters by data-... attributes of slideshow container. T
 Parameters are:
 
 * data-slide-mode
-* data-slide interval
+* data-slide-interval
 * data-slide-fit
 * data-slide-clip
 
@@ -46,4 +46,13 @@ Valid values:
 * "auto" - your slides will change automatically after given period of time
 * "manual" - your slides will change only when you click your slide
 * "default" - your slides will change automatically after given period of time but you can also change slides with our mouseclick.
+
+When you ommit this parameter deafult value "default" will be set.
+
+#### data-slide-interval
+
+Valid values: 
+* "number" - integer value (0 or greater) - time between two slides in miliseconds (1000=1sec)
+
+When you ommit this parameter or given value is not valid, slideshow will use default value "5000"
 
