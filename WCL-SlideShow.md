@@ -67,3 +67,5 @@ Valid values:
 * "height" - image will fit it's height to container height, width will be calculated proportionally
 * "none" - image will not be resized
 
+When you ommit this parameter slideshow will use "none" as default.
+
