@@ -2,7 +2,7 @@
 
 * JavaScript : js/wcl-slideshow.js
 * HTML Markup: 
-`<div class="wcl-slideshow-container" data-slide-mode="auto" data-slide-interval="3000" data-slide-fit="contain" data-slide-clip="true">`
+    `<div class="wcl-slideshow-container" data-slide-mode="auto" data-slide-interval="3000" data-slide-fit="contain" data-slide-clip="true">`
 ><img src="..." alt="...">
 ><img src="..." alt="...">
 >...
