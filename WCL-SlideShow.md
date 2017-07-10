@@ -41,3 +41,9 @@ Parameters are:
 * data-slide-clip
 
 #### data-slide-mode
+
+Valid values: 
+* "auto" - your slides will change automatically after given period of time
+* "manual" - your slides will change only when you click your slide
+* "default" - your slides will change automatically after given period of time but you can also change slides with our mouseclick.
+
