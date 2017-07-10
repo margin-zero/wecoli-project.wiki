@@ -31,3 +31,13 @@ This plugin displays all images from your SlideShow container in order, accordin
 
 ### Parameters
 
+You can set plugins' parameters by data-... attributes of slideshow container. Take a look at the markup example at the top of this page to see how to write params in your HTML code.
+
+Parameters are:
+
+* data-slide-mode
+* data-slide interval
+* data-slide-fit
+* data-slide-clip
+
+#### data-slide-mode
