@@ -67,5 +67,13 @@ Valid values:
 * "height" - image will fit it's height to container height, width will be calculated proportionally
 * "none" - image will not be resized
 
-When you ommit this parameter slideshow will use "none" as default.
+When you ommit this parameter slideshow will use default value "none".
+
+#### data-slide-clip
+
+This parameter says what to do if the image is larger than container - to clip it or not.
+
+Valid values:
+* "true" - clip image
+* "false" - do not clip image - resize container to images' size instead.
 
