@@ -65,7 +65,7 @@ Valid values:
 * "contain" - image will be proportionally resized to display whole image inside of the container and then centered horizontally and vertically
 * "width" - image will fit it's width to containers width, height will be calculated proportionally
 * "height" - image will fit it's height to container height, width will be calculated proportionally
-* "none" - image will not be resized
+* "none" - image will not be resized by plugin but will be displayed according to CSS settings. In initial CSS for this plugin default values for IMG are: { width: 100%; height: auto } so images will be displayed as with "width" parameter.
 
 When you ommit this parameter slideshow will use default value "none".
 
