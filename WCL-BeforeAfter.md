@@ -9,7 +9,7 @@
         <div class="wcl-beforeafter-after">
         </div>
         <div class="wcl-beforeafter-handle">
-            &lt;&nbsp;&gt;
+            <>
         </div>
     </div>
 ```
