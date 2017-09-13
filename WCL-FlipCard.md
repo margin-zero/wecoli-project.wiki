@@ -28,4 +28,6 @@ This plugin needs JavaScript file (js/wcl-flipcard.js), CSS (css/wcl-flipcard.cs
         </div>
     </div>
 
-    
+### How WCL-FlipCard works?
+
+As you can see above - WCL-FlipCard is made of two content containers: .wcl-flipcard-front oraz .wcl-flipcard-back. Put your HTML content into these two containers. When page is loaded you will se only front side container. When you move your mouse over FliCard it flips - turning around Y axis. That's all.
