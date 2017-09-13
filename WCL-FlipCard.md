@@ -1,0 +1,18 @@
+### Plugin elements
+
+* JavaScript : js/wcl-flipcard.js
+* HTML Markup (with example parameters): 
+```
+    <div class="wcl-flipcard-container wcl-flipcard-normal">
+        <div class="wcl-flipcard-front">
+        </div>
+        <div class="wcl-flipcard-back">
+        </div>
+    </div>
+```
+
+* CSS        : css/wcl-flipcard.css
+
+### About WCL-FlipCard
+
+FlipCard is element working like playing card. It has two sides - "front" and "back" and you can see only one side at the time. Initially you can see "front" side of the FlipCard and when you hover mouse over this component - it flips over showing you it's back. When you move your mouse out it flips again to initial position. 
